@@ -1,6 +1,6 @@
 # Runalyze auf runalyze.fv0.de – Arbeitsregeln für Claude Code
 
-Antworte auf Deutsch, direkt und ohne Floskeln. Ergebnisse jeder Unterhaltung in einer md-Datei unter `docs/claude/` festhalten.
+Antworte auf Deutsch, direkt und ohne Floskeln. Ergebnisse jeder Unterhaltung in einer md-Datei unter `docs/claude/` festhalten. Persönliche Daten (Trainings-, Gesundheits-, Körperdaten, Ortsnamen eigener Strecken) nur unter `docs/claude/privat/` ablegen; das Verzeichnis ist per `.gitignore` ausgeschlossen und wird nie committet.
 
 ## Umgebung
 - Dieses Verzeichnis ist per **sshfs** vom Server gemountet: Server `runalyze` (SSH-Alias), Pfad `/var/www/runalyze-codeproducer198`.

@@ -41,3 +41,6 @@ var/logs/*
 !var/logs/.gitkeep
 var/sessions/
 data/.htaccess
+
+# Private Auswertungen (Trainings- und Gesundheitsdaten)
+docs/claude/privat/

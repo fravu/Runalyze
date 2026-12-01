@@ -87,3 +87,9 @@ Unter Tools gibt es jetzt den Abschnitt "Karten & Anstiege" mit drei Einträgen.
   - Buttons: "Nur diese in der Karte", "Alle auswählen", "Auswahl aufheben", "Auf Auswahl zoomen".
   - Das Symbol rechts öffnet die Aktivität.
 - `runalyze-fix11.zip` enthält alle Änderungen seit fix9 und ersetzt fix10 (fix9 muss installiert sein).
+
+## Stand 2026-12-01
+
+- Heatmap, Anstiege und Segmente sind umgesetzt und eingespielt (Commits `79a8f3e3`, `3ce72ce8`, `1ef615f6`). Seit dem 24.09.2026 gibt es keine CRITICAL-Einträge mehr dazu.
+- Hinweis: Claude Code läuft inzwischen direkt auf dem Server (lokale Platte, kein sshfs). Der SSH-Alias `runalyze` ist dort nicht auflösbar, Befehle laufen also lokal. Die DB ist über `php bin/console doctrine:query:sql "…" -e prod` erreichbar.
+- Datenbestand und Segmentnamen stehen in `docs/claude/privat/` (nicht im Repo).
